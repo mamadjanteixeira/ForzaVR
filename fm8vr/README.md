@@ -21,6 +21,12 @@ Play online at your own risk.
 
 Run the game normally once, save your graphics settings and close the game before setup.
 
+> [!WARNING]
+> **Restart the game every time you change the upscaler or anti-aliasing settings.**
+> Save your changes, exit the game completely and relaunch it from FM8VR.
+
+If shadows jump or move too abruptly, turn them off in the game's graphics settings.
+
 Leave frame generation off in the game and driver. DLSS Performance is the best-tested option. TAA, FSR and native resolution are experimental. The first launch can take longer while FM8VR checks the game version and builds a profile.
 
 ## Install
@@ -97,9 +103,8 @@ playing. Try **Mono** mode, and please report it with a debug log.
 The game and the headset runtime must use the same graphics card. On laptops or PCs with integrated graphics,
 set Forza Motorsport to **High performance** in *Windows Settings → System → Display → Graphics*.
 
-**The picture stutters after switching from TAA to DLSS or FSR.**
+**The picture stutters after changing the upscaler or anti-aliasing.**
 Save the new setting, close Forza Motorsport completely and start it again from FM8VR.
-Do this every time you switch from TAA to either DLSS or FSR.
 
 **Low or uneven frame rate.**
 Lower **Render scale**, turn on **Foveated rendering**, use DLSS Performance, or lower the in-game preset.

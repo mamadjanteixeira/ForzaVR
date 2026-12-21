@@ -21,6 +21,12 @@ Play online at your own risk.
 
 Run the game normally once, save your graphics settings and close the game before setup.
 
+> [!WARNING]
+> **Restart the game every time you change the upscaler or anti-aliasing settings.**
+> Save your changes, exit the game completely and relaunch it from FH6VR.
+
+If shadows jump or move too abruptly, turn them off in the game's graphics settings.
+
 Turn off **Screen Space Reflections (SSR)** in the game's graphics settings and save. With SSR on, glass reflections can differ between eyes. The launcher leaves this setting alone. If you want SSR back for monitor play, turn it on manually after restoring game settings.
 
 ## Install
@@ -97,9 +103,8 @@ playing. Try **Mono** mode, and please report it with a debug log.
 The game and the headset runtime must use the same graphics card. On laptops or PCs with integrated graphics,
 set Forza Horizon 6 to **High performance** in *Windows Settings → System → Display → Graphics*.
 
-**The picture stutters after switching from TAA to DLSS or FSR.**
+**The picture stutters after changing the upscaler or anti-aliasing.**
 Save the new setting, close Forza Horizon 6 completely and start it again from FH6VR.
-Do this every time you switch from TAA to either DLSS or FSR.
 
 **Low or uneven frame rate.**
 Lower **Render scale**, turn on **Foveated rendering**, use DLSS Performance, or lower the in-game preset.
