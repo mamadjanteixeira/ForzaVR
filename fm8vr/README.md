@@ -1,0 +1,148 @@
+# ForzaVR: VR mod for Forza Motorsport (PC)
+
+![Forza Motorsport VR launcher](../media/fm8vr_launcher.png)
+
+ForzaVR lets you play **Forza Motorsport** (2023, PC) in a PC VR headset. Each eye gets its own view, so you get
+true 3D depth and real-world scale from the cockpit. Your head movement drives the camera. Menus, replays and
+other cameras show on a floating flat screen.
+
+FM8VR is free and was released alongside the [ForzaVR](https://github.com/mamadjanteixeira/ForzaVR) mods for Forza Horizon 5 and 6.
+
+> ForzaVR is an unofficial fan project. It isn't made, supported or endorsed by Microsoft, Turn 10 Studios or
+> Playground Games. "Forza" and "Forza Motorsport" are trademarks of Microsoft. Use the mod at your own risk.
+
+## Online play
+
+The mod changes graphics settings, the camera and rendering. It doesn't change the game's physics, cars or results. It
+does load a file into the game, though, and no one can promise how the game's online services will treat that.
+Play online at your own risk.
+
+## Before you play
+
+Run the game normally once, save your graphics settings and close the game before setup.
+
+Leave frame generation off in the game and driver. DLSS Performance is the best-tested option. TAA, FSR and native resolution are experimental. The first launch can take longer while FM8VR checks the game version and builds a profile.
+
+## Install
+
+1. Download the latest ZIP with `fm8vr` in the filename from the [Releases page](https://github.com/mamadjanteixeira/ForzaVR/releases).
+2. Extract the entire zip into its own folder. Open `fm8vr.exe`. Windows may flag an unfamiliar publisher. Only proceed if you trust the source.
+3. Check **Game folder**. If Start is disabled, click **Browse** and select the installed game's executable. For Steam use the original library folder with its app manifest.
+
+## Play
+
+1. Connect the headset, select its OpenXR runtime and put it on. For Virtual Desktop, connect to the PC first. If SteamVR is your OpenXR runtime, the launcher can start it through Steam.
+2. Press **START VR + FORZA MOTORSPORT 8**. If FM8VR needs to install or update `dxgi.dll`, approve the Windows prompt on your desktop before VR starts. If another mod uses that filename, you can cancel or let FM8VR back it up. Then wait for the headset check.
+3. FM8VR sets the headset resolution, windowed mode and SDR. Where available it also sets UI scale to 100%, unlocks frame rate and turns motion blur off. These settings persist until restored. The launcher records changed values next to the game's settings.
+4. Leave the launcher open for hotkeys. Menus, replays and chase cameras appear on a floating screen. Enter cockpit view for 3D and press **Ctrl+Space** to recenter.
+5. Close the game when done. If the host is still running, press **Stop VR**.
+
+The game window on your monitor fits the available desktop space and keeps the headset picture's proportions.
+Drag it where you want it. FM8VR remembers its position separately from the launcher and centres it if the monitor is disconnected.
+
+## Hotkeys
+
+These work while the launcher is open and the game has focus in VR. Allow half a second after switching windows.
+
+| Keys | Action |
+|---|---|
+| **Ctrl+Space** | Recenter the view in the seat |
+| **Shift+Alt + W / S** | Move the seat forward / back (1 cm per press) |
+| **Shift+Alt + A / D** | Move the seat left / right |
+| **Shift+Alt + Q / E** | Move the seat down / up |
+| **Shift+Alt+H** | Hide or show the HUD while driving (you can change this key under **HUD**) |
+
+## Launcher settings
+
+Start with **Stereo** and **100%** render scale. **Mono** keeps head tracking and shows the same view to both eyes. Restart the game after changing mode or render scale.
+
+Seat adjustments are saved per car when the game identifies it. The screenshot shows custom HUD settings. The default HUD shortcut is **Shift+Alt+H**. Hover over any setting for details.
+
+## Updating
+
+Download the new zip using **New update available**. Close the game, host and old launcher, then extract the zip into a new folder. Open `fm8vr.exe` in the new folder.
+
+Your settings are kept. They're stored in `%LOCALAPPDATA%\forzavr\fm8vr\`, not in the ForzaVR folder.
+
+## Uninstall
+
+1. Close the game, then click **Uninstall mod** in the launcher.
+2. Click **Restore game settings** if you want the game's old resolution back for flat-screen play.
+3. Delete the ForzaVR folder. To remove settings and logs as well, delete `%LOCALAPPDATA%\forzavr\fm8vr\`.
+
+## Troubleshooting
+
+**Start failed or the headset check timed out.**
+Read the launcher footer. Hover over shortened messages for the full text. Check the active OpenXR runtime, reconnect the headset and try again. For an inverted image with SteamVR, close the game and host, start SteamVR manually and wait until the headset is ready before pressing Start. The automatic warmup still needs verification on more setups.
+
+**The game settings are missing or unreadable.**
+Run the game normally, save its graphics options and close it. Check that the selected game folder matches the store you use. If setup already changed settings, close the game before using **Restore game settings**.
+
+**The image looks washed out or the launcher warns about HDR.**
+Turn HDR off in the game and restart. FM8VR blocks unsupported colour requests. A warning can mean the game requested HDR even though output stayed SDR.
+
+**The headset image is missing or scaled down.**
+Reduce **Render scale** and restart. The runtime limits the size of headset images. If image transfer has stopped, close and restart the game.
+
+
+**The headset shows only a flat screen while driving.**
+Each time the game starts with the mod, the mod looks up what it needs inside the game. It checks the saved profile against the running game. Allow a few seconds. If driving stays flat, close the game, start again from the launcher, and
+if it still happens [report it](#reporting-a-problem) with a debug log.
+
+**"Stereo failed: both eyes show one image".**
+The mod couldn't draw the left eye on your setup and shows the same image to both eyes so you can keep
+playing. Try **Mono** mode, and please report it with a debug log.
+
+**The headset says "The game runs on a different GPU than the headset".**
+The game and the headset runtime must use the same graphics card. On laptops or PCs with integrated graphics,
+set Forza Motorsport to **High performance** in *Windows Settings → System → Display → Graphics*.
+
+**The picture stutters after switching from TAA to DLSS or FSR.**
+Save the new setting, close Forza Motorsport completely and start it again from FM8VR.
+Do this every time you switch from TAA to either DLSS or FSR.
+
+**Low or uneven frame rate.**
+Lower **Render scale**, turn on **Foveated rendering**, use DLSS Performance, or lower the in-game preset.
+Turning on *Hardware-accelerated GPU scheduling* in *Windows Settings → Display → Graphics* helped on the
+tested PC. Close other programs that use the graphics card.
+
+**A hotkey doesn't work.**
+Another program already uses it. The launcher's footer says which hotkeys couldn't be registered; for the
+HUD hotkey, the note appears under **HUD**.
+
+**ReShade, OptiScaler or another mod that uses `dxgi.dll`.**
+They can't run at the same time as ForzaVR. The installer keeps a backup of the other mod's file, and
+**Uninstall mod** puts it back.
+
+**Antivirus warning.**
+ForzaVR works by loading its own `dxgi.dll` into the game, which some antivirus programs flag. The files are
+the ones from this repository's releases page. If you're unsure, only download them from there.
+
+## Reporting a problem
+
+1. Tick **Debug log** in the launcher.
+2. Start VR, reproduce the problem, then close the game.
+3. Click **Open logs**. Remove personal details from the files ending in `-debug.log`, zip only those files and attach the zip to a new
+   [issue](https://github.com/mamadjanteixeira/ForzaVR/issues).
+4. Say which headset, OpenXR runtime, graphics card, game store (Xbox app or Steam) and upscaler you use.
+
+## ❤️ Support Development
+
+ForzaVR is a free, independent passion project I work on in my spare time. If you enjoy the mod and
+would like to support its continued development, consider buying me a coffee.
+
+Every contribution is greatly appreciated and helps keep the project moving forward!
+
+[![Buy me a coffee on Ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/Z0T82CEPDP)
+
+**Donations are entirely optional. ForzaVR is free and will remain free.**
+
+## Tested configuration
+
+ForzaVR is made and tested by one person on one PC, so other setups may behave differently:
+
+- Tested with Forza Motorsport from the Xbox app, NVIDIA RTX 5070 Ti, DLSS Performance and Meta Quest 3 through
+  Virtual Desktop (VDXR).
+- Steam, other GPUs, headsets and runtimes are unverified for this release.
+
+Reports from other setups help a lot. Please open an [issue](https://github.com/mamadjanteixeira/ForzaVR/issues), including when everything works.
