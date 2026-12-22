@@ -11,6 +11,17 @@ FH6VR is free and was released alongside the [ForzaVR](https://github.com/mamadj
 > ForzaVR is an unofficial fan project. It isn't made, supported or endorsed by Microsoft, Turn 10 Studios or
 > Playground Games. "Forza" and "Forza Horizon 6" are trademarks of Microsoft. Use the mod at your own risk.
 
+## Features
+
+- True stereoscopic 3D rendering
+- Head tracking with positional movement
+- Adjustable seating positions saved per car
+- Customisable HUD and cockpit shake
+- Foveated rendering and adjustable render scale
+- Floating virtual screen for menus, replays and external cameras
+- OpenXR support
+- Dedicated launcher with automatic installation and removal
+
 ## Online play
 
 The mod changes graphics settings, the camera and rendering. It doesn't change the game's physics, cars or results. It
