@@ -33,12 +33,12 @@ If you lose depth after switching from DLSS to TAA, switch back to DLSS. Check e
 
 1. Download the latest ZIP with `fh5vr` in the filename from the [Releases page](https://github.com/mamadjanteixeira/ForzaVR/releases).
 2. Extract the entire zip into its own folder. Open `fh5vr.exe`. Windows may flag an unfamiliar publisher. Only proceed if you trust the source.
-3. Check **Game folder**. If Start is disabled, click **Browse** and select the installed game's executable. For Steam use the original library folder with its app manifest.
+3. Check **Game folder**. If Start is disabled, click **Browse** and select the folder that contains the game's exe. For the Xbox app you can also select the game's main folder, the one with `Content` inside. For Steam use the original library folder with its app manifest.
 
 ## Play
 
 1. Connect the headset, select its OpenXR runtime and put it on. For Virtual Desktop, connect to the PC first. If SteamVR is your OpenXR runtime, the launcher can start it through Steam.
-2. Press **START VR + FORZA HORIZON 5**. If FH5VR needs to install or update `dxgi.dll`, approve the Windows prompt on your desktop before VR starts. If another mod uses that filename, you can cancel or let FH5VR back it up. Then wait for the headset check.
+2. Press **START VR + FORZA HORIZON 5**. If FH5VR needs to install or update `dxgi.dll`, approve the Windows prompt on your desktop before VR starts. If the game folder already contains a different `dxgi.dll`, you can cancel or let FH5VR back it up and replace it. Then wait for the headset check.
 3. FH5VR sets the headset resolution, windowed mode and SDR. Where available it also sets UI scale to 100%, unlocks frame rate and turns motion blur off. These settings persist until restored. The launcher records changed values next to the game's settings.
 4. Leave the launcher open for hotkeys. Menus, replays and chase cameras appear on a floating screen. Enter cockpit view for 3D and press **Ctrl+Space** to recenter.
 5. Close the game when done. If the host is still running, press **Stop VR**.
@@ -115,9 +115,9 @@ tested PC. Close other programs that use the graphics card.
 Another program already uses it. The launcher's footer says which hotkeys couldn't be registered; for the
 HUD hotkey, the note appears under **HUD**.
 
-**ReShade, OptiScaler or another mod that uses `dxgi.dll`.**
-They can't run at the same time as ForzaVR. The installer keeps a backup of the other mod's file, and
-**Uninstall mod** puts it back.
+**The game folder already contains a different `dxgi.dll`.**
+The game can use only one `dxgi.dll` from this folder at a time. If you approve the replacement,
+the installer backs up the existing file. **Uninstall mod** restores it.
 
 **Antivirus warning.**
 ForzaVR works by loading its own `dxgi.dll` into the game, which some antivirus programs flag. The files are
