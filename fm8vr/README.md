@@ -40,7 +40,7 @@ Leave frame generation off in the game and driver. DLSS Performance is the best-
 1. Connect the headset, select its OpenXR runtime and put it on. For Virtual Desktop, connect to the PC first. If SteamVR is your OpenXR runtime, the launcher can start it through Steam.
 2. Press **START VR + FORZA MOTORSPORT 8**. If FM8VR needs to install or update `dxgi.dll`, approve the Windows prompt on your desktop before VR starts. If the game folder already contains a different `dxgi.dll`, you can cancel or let FM8VR back it up and replace it. Then wait for the headset check.
 3. FM8VR sets the headset resolution, windowed mode and SDR. Where available it also sets UI scale to 100%, unlocks frame rate and turns motion blur off. These settings persist until restored. The launcher records changed values next to the game's settings.
-4. Leave the launcher open for hotkeys. Menus, replays and chase cameras appear on a floating screen. Enter cockpit view for 3D and press **Ctrl+Space** to recenter.
+4. Leave the launcher open for hotkeys. Menus, replays and chase cameras appear on a floating screen. Enter cockpit view for 3D and press **Ctrl+Space** to recenter (you can change this key).
 5. Close the game when done. If the host is still running, press **Stop VR**.
 
 The game window on your monitor fits the available desktop space and keeps the headset picture's proportions.
@@ -49,20 +49,27 @@ Drag it where you want it. FM8VR remembers its position separately from the laun
 ## Hotkeys
 
 These work while the launcher is open and the game has focus in VR. Allow half a second after switching windows.
+You can change every key in the launcher under **Hotkeys**. These are the defaults:
 
 | Keys | Action |
 |---|---|
 | **Ctrl+Space** | Recenter the view in the seat |
-| **Shift+Alt + W / S** | Move the seat forward / back (1 cm per press) |
-| **Shift+Alt + A / D** | Move the seat left / right |
-| **Shift+Alt + Q / E** | Move the seat down / up |
-| **Shift+Alt+H** | Hide or show the HUD while driving (you can change this key under **HUD**) |
+| **Ctrl + Up / Down** | Move the seat forward / back (1 cm per press) |
+| **Ctrl + Left / Right** | Move the seat left / right |
+| **Ctrl+Shift + Up / Down** | Move the seat up / down |
+| **Ctrl+H** | Hide or show the HUD while driving |
+
+If you updated from version 0.9.2 or older, you keep the keys you had: **Shift+Alt** with **W/S**, **A/D** and **Q/E** for the
+seat, and your own HUD key. Press **Reset hotkeys** to get the ones above.
+
+To change a hotkey, click its box and press the new keys. **Delete**, **Backspace** or **Esc** turns it off.
+**Reset hotkeys** brings the defaults back. Choose keys the game doesn't use, because the game may not receive them any more.
 
 ## Launcher settings
 
 Start with **Stereo** and **100%** render scale. **Mono** keeps head tracking and shows the same view to both eyes. Restart the game after changing mode or render scale.
 
-Seat adjustments are saved per car when the game identifies it. The screenshot shows custom HUD settings. The default HUD shortcut is **Shift+Alt+H**. Hover over any setting for details.
+Seat adjustments are saved per car when the game identifies it. The screenshot shows custom HUD settings. The default HUD shortcut is **Ctrl+H**. Hover over any setting for details.
 
 ## Updating
 
@@ -112,8 +119,8 @@ Turning on *Hardware-accelerated GPU scheduling* in *Windows Settings → Displa
 tested PC. Close other programs that use the graphics card.
 
 **A hotkey doesn't work.**
-Another program already uses it. The launcher's footer says which hotkeys couldn't be registered; for the
-HUD hotkey, the note appears under **HUD**.
+Another program already uses it, or two actions have the same keys. The launcher marks that hotkey as *taken* under
+**Hotkeys** and says why. Choose other keys there.
 
 **The game folder already contains a different `dxgi.dll`.**
 The game can use only one `dxgi.dll` from this folder at a time. If you approve the replacement,
