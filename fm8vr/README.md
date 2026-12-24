@@ -50,8 +50,8 @@ Leave frame generation off in the game and driver. DLSS Performance is the best-
 
 1. Connect the headset, select its OpenXR runtime and put it on. For Virtual Desktop, connect to the PC first. If SteamVR is your OpenXR runtime, the launcher can start it through Steam.
 2. Press **START VR + FORZA MOTORSPORT 8**. If FM8VR needs to install or update `dxgi.dll`, approve the Windows prompt on your desktop before VR starts. If the game folder already contains a different `dxgi.dll`, you can cancel or let FM8VR back it up and replace it. Then wait for the headset check.
-3. FM8VR sets the headset resolution, windowed mode and SDR. Where available it also sets UI scale to 100%, unlocks frame rate and turns motion blur off. These settings persist until restored. The launcher records changed values next to the game's settings.
-4. Leave the launcher open for hotkeys. Menus, replays and chase cameras appear on a floating screen. Enter cockpit view for 3D and press **Ctrl+Space** to recenter (you can change this key).
+3. FM8VR sets the headset resolution, windowed mode and SDR. Where available it also sets UI scale to 100%, unlocks frame rate and turns motion blur off. In **Stereo** it also turns the game's DLSS frame generation off. These settings persist until restored. The launcher records changed values next to the game's settings.
+4. Leave the launcher open for hotkeys. For 3D, switch to the cockpit camera that shows the steering wheel. Menus, replays and every other camera, including the cockpit camera without the wheel, appear on a floating flat screen. Press **Ctrl+Space** to recenter (you can change this key).
 5. Close the game when done. If the host is still running, press **Stop VR**.
 
 The game window on your monitor fits the available desktop space and keeps the headset picture's proportions.
@@ -79,6 +79,8 @@ To change a hotkey, click its box and press the new keys. **Delete**, **Backspac
 ## Launcher settings
 
 Start with **Stereo** and **100%** render scale. **Mono** keeps head tracking and shows the same view to both eyes. Restart the game after changing mode or render scale.
+
+**HUD distance** sets how far ahead of you the HUD appears while driving in **Stereo**. It fills the same part of your view at any distance; **Panel size** changes that. The default is 2 m.
 
 Seat adjustments are saved per car when the game identifies it. The screenshot shows custom HUD settings. The default HUD shortcut is **Ctrl+H**. Hover over any setting for details.
 
@@ -110,8 +112,11 @@ Reduce **Render scale** and restart. The runtime limits the size of headset imag
 
 
 **The headset shows only a flat screen while driving.**
-Each time the game starts with the mod, the mod looks up what it needs inside the game. It checks the saved profile against the running game. Allow a few seconds. If driving stays flat, close the game, start again from the launcher, and
-if it still happens [report it](#reporting-a-problem) with a debug log.
+Check the camera first. VR works only in the cockpit camera that shows the steering wheel. The cockpit camera without the wheel and the hood, bumper and chase cameras stay flat, and the launcher shows *Flat screen (other camera)* under **Status**. Switch with the game's camera button.
+
+On a rolling start and in practice, VR starts when you get control of the car. If you last used the keyboard or mouse, it starts about 2.5 seconds later.
+
+If it stays flat in the right camera, close the game and start it again from the launcher. Each time the game starts, the mod looks up what it needs inside the game and checks it against the saved profile, which can take a few seconds. If it still happens, [report it](#reporting-a-problem) with a debug log.
 
 **"Stereo failed: both eyes show one image".**
 The mod couldn't draw the left eye on your setup and shows the same image to both eyes so you can keep
@@ -164,8 +169,10 @@ Every contribution is greatly appreciated and helps keep the project moving forw
 
 ForzaVR is made and tested by one person on one PC, so other setups may behave differently:
 
-- Tested with Forza Motorsport from the Xbox app, NVIDIA RTX 5070 Ti, DLSS Performance and Meta Quest 3 through
-  Virtual Desktop (VDXR).
-- Steam, other GPUs, headsets and runtimes are unverified for this release.
+- Tested most with Forza Motorsport from the Xbox app, NVIDIA RTX 5070 Ti, DLSS Performance and Meta Quest 3 through
+  Virtual Desktop (VDXR). SteamVR, FSR and TAA had shorter tests on the same PC.
+- A player confirmed that VR works with the Xbox app version, NVIDIA RTX 5080 and HP Reverb G2 (Oasis driver) through SteamVR.
+- A player's log shows VR running with the Steam version, an NVIDIA RTX card and DLSS Performance.
+- AMD and Intel graphics cards and other headsets are unverified.
 
 Reports from other setups help a lot. Please open an [issue](https://github.com/mamadjanteixeira/ForzaVR/issues), including when everything works.
