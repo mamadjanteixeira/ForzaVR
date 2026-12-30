@@ -44,7 +44,7 @@ If shadows jump or move too abruptly, turn them off in the game's graphics setti
 
 1. Download the latest ZIP with `fh6vr` in the filename from the [Releases page](https://github.com/mamadjanteixeira/ForzaVR/releases).
 2. Extract the entire zip into its own folder. Open `fh6vr.exe`. Windows may flag an unfamiliar publisher. Only proceed if you trust the source.
-3. Check **Game folder**. If Start is disabled, click **Browse** and select the folder that contains the game's exe. For the Xbox app you can also select the game's main folder, the one with `Content` inside. For Steam use the original library folder with its app manifest.
+3. Check **Game folder**. If Start is disabled, click **Browse** and select the folder that contains the game's exe. For the Xbox app you can also select the game's main folder, the one with `Content` inside. For Steam use the game's original folder inside `steamapps\common`.
 
 ## Play
 
@@ -76,13 +76,21 @@ seat, and your own HUD key. Press **Reset hotkeys** to get the ones above.
 To change a hotkey, click its box and press the new keys. **Delete**, **Backspace** or **Esc** turns it off.
 **Reset hotkeys** brings the defaults back. Choose keys the game doesn't use, because the game may not receive them any more.
 
+**Wheel, button box or controller:** click the box in the column **Wheel or controller** and press the button, or two or more
+buttons of the same device together, for example **LB** and **D-pad up**. The key beside it keeps working.
+
+- The game gets the button too. Choose one that does nothing in the game, or clear it in the game's own controls.
+- On a controller the game uses every button, so take two together that do no harm while you drive.
+- Holding a seat button keeps moving the seat, as with a key.
+- *Not connected* means the device is off or unplugged. The hotkey works again when it is back.
+
 ## Launcher settings
 
 Start with **Stereo** and **100%** render scale. **Mono** keeps head tracking and shows the same view to both eyes. Restart the game after changing mode or render scale.
 
 **HUD distance** sets how far ahead of you the HUD appears while driving in **Stereo**. It fills the same part of your view at any distance; **Panel size** changes that. The default is 2 m.
 
-Seat adjustments are saved per car when the game identifies it. The screenshot shows custom HUD settings. The default HUD shortcut is **Ctrl+H**. Hover over any setting for details.
+Seat adjustments are saved per car when the game identifies it. A car you have not adjusted has the seat 9 cm forward. The screenshot shows custom HUD settings. The default HUD shortcut is **Ctrl+H**. Hover over any setting for details.
 
 ## Updating
 
@@ -131,14 +139,26 @@ set Forza Horizon 6 to **High performance** in *Windows Settings → System → 
 **The picture stutters after changing the upscaler or anti-aliasing.**
 Save the new setting, close Forza Horizon 6 completely and start it again from FH6VR.
 
+**The VR overlay shows the full frame rate, but the graphics card is always at 99%.**
+VR overlays, such as the one in the Oculus Debug Tool, measure the program that sends the pictures to the headset, not the
+game. They show your headset's full rate and plenty of headroom even when the game is slower. While driving in VR, turn on
+the game's own frame rate display, or look at **Game fps** under **Status** in the launcher:
+
+- **Below your headset's rate:** the graphics card is at its limit. See *Low or uneven frame rate* below.
+- **The same as your headset's rate:** all is well. The game waits for the headset, and the graphics card is just busy.
+- **Above it (only the game's own display can show this):** please [report it](#reporting-a-problem) with a debug log.
+
+The game's own resolution setting changes nothing in VR. Use **Render scale** in the launcher and restart the game.
+
 **Low or uneven frame rate.**
 Lower **Render scale**, turn on **Foveated rendering**, use DLSS Performance, or lower the in-game preset.
+**Car LOD quality** at 1.0× keeps other cars as detailed as on a monitor. Lower it or turn it off if races with many cars are slow.
 Turning on *Hardware-accelerated GPU scheduling* in *Windows Settings → Display → Graphics* helped on the
 tested PC. Close other programs that use the graphics card.
 
 **A hotkey doesn't work.**
-Another program already uses it, or two actions have the same keys. The launcher marks that hotkey as *taken* under
-**Hotkeys** and says why. Choose other keys there.
+Another program already uses it, or two actions have the same keys or button. The launcher marks that hotkey as *taken* under
+**Hotkeys** and says why. Choose others there. For a button, also check that the launcher doesn't say *not connected*.
 
 **The game folder already contains a different `dxgi.dll`.**
 The game can use only one `dxgi.dll` from this folder at a time. If you approve the replacement,
@@ -173,6 +193,7 @@ ForzaVR is made and tested by one person on one PC, so other setups may behave d
 
 - Tested most with Forza Horizon 6 from Steam, NVIDIA RTX 5070 Ti, DLSS Performance and Meta Quest 3 through
   Virtual Desktop (VDXR). SteamVR, and FSR, XeSS and TAA as anti-aliasing at full resolution, had shorter tests on the same PC.
-- The Xbox app version, AMD and Intel graphics cards and other headsets are unverified.
+- A player's log shows VR running with the Xbox app version, NVIDIA RTX 5090 and Meta Quest 3 through Virtual Desktop (VDXR).
+- AMD and Intel graphics cards and other headsets are unverified.
 
 Reports from other setups help a lot. Please open an [issue](https://github.com/mamadjanteixeira/ForzaVR/issues), including when everything works.
