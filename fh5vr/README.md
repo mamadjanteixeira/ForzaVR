@@ -38,6 +38,8 @@ Run the game normally once, save your graphics settings and close the game befor
 
 If shadows jump or move too abruptly, turn them off in the game's graphics settings.
 
+**Disable Screen Space in VR** (on by default) turns off the game's Screen Space Reflections (SSR) while VR runs, because they shift as you move your head. The game's own setting stays as you set it and applies again on the monitor. Untick it to use them in VR. Reflections can then differ between eyes. Ray tracing is not affected.
+
 If you lose depth after switching from DLSS to TAA, switch back to DLSS. Check each eye while parked. If objects are missing, lighting differs between eyes or depth still looks wrong, close the game, select **Mono** and restart. For dark lines around the wheel or arms, try the highest **SSAO Quality** setting. This can lower the frame rate.
 
 ## Install

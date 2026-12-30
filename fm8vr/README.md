@@ -38,6 +38,8 @@ Run the game normally once, save your graphics settings and close the game befor
 
 If shadows jump or move too abruptly, turn them off in the game's graphics settings.
 
+**Disable Screen Space in VR** (on by default) turns off the game's screen space reflections while VR runs, because they shift as you move your head. The game has no setting of its own for them. Untick it to see them in VR. Ray tracing is not affected.
+
 Leave frame generation off in the game and driver. DLSS Performance is the best-tested option. TAA, FSR and native resolution are experimental. The first launch can take longer while FM8VR checks the game version and builds a profile.
 
 ## Install

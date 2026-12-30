@@ -38,7 +38,7 @@ Run the game normally once, save your graphics settings and close the game befor
 
 If shadows jump or move too abruptly, turn them off in the game's graphics settings.
 
-Turn off **Screen Space Reflections (SSR)** in the game's graphics settings and save. With SSR on, glass reflections can differ between eyes. The launcher leaves this setting alone. If you want SSR back for monitor play, turn it on manually after restoring game settings.
+**Disable Screen Space in VR** (on by default) turns off the game's Screen Space Reflections (SSR) and Screen Space GI while VR runs, because both shift as you move your head. The game's own settings stay as you set them and apply again on the monitor. Untick it to use them in VR. Reflections can then differ between eyes. Ray tracing is not affected.
 
 ## Install
 
