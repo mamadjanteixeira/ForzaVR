@@ -193,6 +193,7 @@ ForzaVR is made and tested by one person on one PC, so other setups may behave d
 
 - Tested most with Forza Horizon 6 from Steam, NVIDIA RTX 5070 Ti, DLSS Performance and Meta Quest 3 through
   Virtual Desktop (VDXR). SteamVR, and FSR, XeSS and TAA as anti-aliasing at full resolution, had shorter tests on the same PC.
+  The Xbox app version had a shorter test there too.
 - A player's log shows VR running with the Xbox app version, NVIDIA RTX 5090 and Meta Quest 3 through Virtual Desktop (VDXR).
 - AMD and Intel graphics cards and other headsets are unverified.
 

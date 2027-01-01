@@ -194,7 +194,8 @@ Every contribution is greatly appreciated and helps keep the project moving forw
 ForzaVR is made and tested by one person on one PC, so other setups may behave differently:
 
 - Tested most with Forza Horizon 5 from the Xbox app, NVIDIA RTX 5070 Ti, DLSS Performance and Meta Quest 3 through
-  Virtual Desktop (VDXR). FSR, XeSS and TAA have had little testing.
+  Virtual Desktop (VDXR). FSR, XeSS and TAA have had little testing. The Steam version
+  had a shorter test on the same PC.
 - A player's log shows VR running on another PC with the same graphics card, headset and runtime.
 - A player's log shows VR running with the Steam version, NVIDIA RTX 5090 and Pimax Dream Air through Pimax's own OpenXR runtime.
 - SteamVR, AMD and Intel graphics cards and other headsets are unverified.
